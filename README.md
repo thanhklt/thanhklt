@@ -24,14 +24,6 @@
 - 📂 Explore my [Glamira Analytics Pipeline](https://github.com/thanhklt/glamira-pipeline-python-mongodb-gcs-bigquery-dbt-looker), from **MongoDB to BigQuery and Looker Studio**.
 - 👨‍💻 All of my public projects are available [here](https://github.com/thanhklt?tab=repositories).
 
-### Contributions
-
-<p>
-  <a href="https://github.com/thanhklt?tab=overview">
-    <img src="https://ghchart.rshah.org/39d353/thanhklt" alt="Thanh Nguyen's GitHub contribution calendar" width="100%" />
-  </a>
-</p>
-
 ### Connect with me
 
 <p>
@@ -51,60 +43,44 @@
 
 ### Languages and tools
 
-#### Programming languages
-
 <p>
+  <strong>Programming languages:</strong>
   <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&amp;logo=python&amp;logoColor=3776ab" alt="Python" height="20" />
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&amp;logo=javascript&amp;logoColor=f7df1e" alt="JavaScript" height="20" />
   <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&amp;logo=databricks&amp;logoColor=58a6ff" alt="SQL" height="20" />
 </p>
 
-#### Databases
-
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&amp;logo=postgresql&amp;logoColor=4169e1" alt="PostgreSQL" height="20" />  <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&amp;logo=mongodb&amp;logoColor=47a248" alt="MongoDB" height="20" />
+  <strong>Databases:</strong>
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&amp;logo=postgresql&amp;logoColor=4169e1" alt="PostgreSQL" height="20" />
+  <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&amp;logo=mongodb&amp;logoColor=47a248" alt="MongoDB" height="20" />
   <img src="https://img.shields.io/badge/BigQuery-0d1117?style=flat-square&amp;logo=googlebigquery&amp;logoColor=669df6" alt="BigQuery" height="20" />
 </p>
 
-#### Backend
-
 <p>
+  <strong>Backend:</strong>
   <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&amp;logo=fastapi&amp;logoColor=009688" alt="FastAPI" height="20" />
   <img src="https://img.shields.io/badge/Jinja-0d1117?style=flat-square&amp;logo=jinja&amp;logoColor=b41717" alt="Jinja" height="20" />
   <img src="https://img.shields.io/badge/HTMX-0d1117?style=flat-square&amp;logo=htmx&amp;logoColor=3366cc" alt="HTMX" height="20" />
 </p>
 
-#### Frontend
-
 <p>
+  <strong>Frontend:</strong>
   <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&amp;logo=html5&amp;logoColor=e34f26" alt="HTML" height="20" />
   <img src="https://img.shields.io/badge/CSS-0d1117?style=flat-square&amp;logo=css&amp;logoColor=663399" alt="CSS" height="20" />
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&amp;logo=javascript&amp;logoColor=f7df1e" alt="JavaScript" height="20" />
   <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&amp;logo=react&amp;logoColor=61dafb" alt="React" height="20" />
 </p>
 
-#### Data Engineering
-
 <p>
+  <strong>Data Engineering:</strong>
   <img src="https://img.shields.io/badge/Apache_Kafka-0d1117?style=flat-square&amp;logo=apachekafka&amp;logoColor=c9d1d9" alt="Apache Kafka" height="20" />
   <img src="https://custom-icon-badges.demolab.com/badge/dbt-0d1117?style=flat-square&amp;logo=dbt&amp;logoColor=ff694b" alt="dbt" height="20" />
 </p>
 
-#### Tools
-
 <p>
+  <strong>Tools:</strong>
   <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&amp;logo=docker&amp;logoColor=2496ed" alt="Docker" height="20" />
   <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&amp;logo=git&amp;logoColor=f05032" alt="Git" height="20" />
   <img src="https://img.shields.io/badge/Google_Cloud-0d1117?style=flat-square&amp;logo=googlecloud&amp;logoColor=4285f4" alt="Google Cloud" height="20" />
-</p>
-
-### GitHub stats
-
-<p>
-  <a href="https://github.com/thanhklt">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhklt&amp;theme=github_dark" alt="Thanh Nguyen's GitHub statistics" width="49%" />
-  </a>
-  <a href="https://github.com/thanhklt?tab=repositories">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhklt&amp;theme=github_dark" alt="Languages used across Thanh Nguyen's public repositories" width="49%" />
-  </a>
 </p>
