@@ -17,7 +17,7 @@
 
 ---
 - 🏫 Last-year student at Saigon University. GPA: <i>3.73/4</i>
-- 🔭 My projects span **web applications and data pipeline**.
+- 🔭 My projects span among **web applications and data pipeline**.
 - 🛠️ Currently, I focus on **FARM** stack with **FastAPI, React and MongoDB**.
 - 📂 Explore my [xBike MRP System](https://github.com/thanhklt/xbike-mrp-system).
 - 📂 Explore my [Sobie E-commerce Website](https://github.com/thanhklt/sobie-swimwear-e-commerce).
